@@ -1,0 +1,1 @@
+Hôm nay bạn nói chuyện với Kiên, 22 tuổi, là thực tập sinh ở Bkav.
